@@ -1,0 +1,13 @@
+Package: prop
+Type: Package
+Title: Submit gsoc proposals.
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Pratish",
+    )
+  )
+Description: Submit gsoc proposals before deadline!
+License: What license is it under?
+Encoding: UTF-8
+LazyData: true
